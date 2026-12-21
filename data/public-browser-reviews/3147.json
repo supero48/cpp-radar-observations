@@ -3,14 +3,17 @@
   "method": "agent_public_browser_review",
   "school_id": 3147,
   "source_url": "https://ilke.si/",
-  "observed_at": "2026-12-14T07:53:31.216Z",
+  "observed_at": "2026-12-21T07:37:05.990Z",
   "page_title": "Šola vožnje ILKE",
   "public_evidence": {
     "context": "Prijava na CPP Kategorija B, AM in A1 osnovni del",
-    "locality": "Koper",
-    "text": "BREZPLAČEN CPP\n14.12.2026 ob 16 uri"
+    "localities": [
+      "Koper",
+      "Ilirska Bistrica"
+    ],
+    "text": "Koper: 11.01.2027 ob 16 uri\nIlirska Bistrica: 11.01.2027 ob 16 uri"
   },
-  "course_count": 1,
-  "rendered_html": "<!doctype html><html lang=\"sl\"><head><meta charset=\"utf-8\"><title>Šola vožnje ILKE</title><script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"EducationEvent\",\"@id\":\"https://ilke.si/#vzi-browser-cpp-koper-20261214\",\"name\":\"Osnovni del tečaja CPP — kategorije B, AM, A1\",\"organizer\":{\"@type\":\"EducationalOrganization\",\"name\":\"Šola vožnje ILKE\"},\"description\":\"Prijava na CPP Kategorija B, AM in A1 osnovni del. Koper. BREZPLAČEN CPP 14.12.2026 ob 16 uri.\",\"startDate\":\"2026-12-14T16:00:00\",\"url\":\"https://ilke.si/\",\"inLanguage\":\"sl\",\"location\":{\"@type\":\"Place\",\"name\":\"Koper\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Koper\",\"addressCountry\":\"SI\"}}}]</script></head><body><main><h1>Tečaji CPP</h1></main></body></html>",
-  "content_sha256": "98730d9d16648455d825f48d7a86804f6c42f51c964f0fc5ec6fdfc55658f847"
+  "course_count": 2,
+  "rendered_html": "<!doctype html><html lang=\"sl\"><head><meta charset=\"utf-8\"><title>Šola vožnje ILKE</title><script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"EducationEvent\",\"@id\":\"https://ilke.si/#vzi-browser-cpp-koper-20270111\",\"name\":\"Osnovni del tečaja CPP — kategorije B, AM, A1\",\"organizer\":{\"@type\":\"EducationalOrganization\",\"name\":\"Šola vožnje ILKE\"},\"description\":\"Prijava na CPP Kategorija B, AM in A1 osnovni del. Koper. 11.01.2027 ob 16 uri.\",\"startDate\":\"2027-01-11T16:00:00\",\"url\":\"https://ilke.si/prijava-na-cpp/\",\"inLanguage\":\"sl\",\"location\":{\"@type\":\"Place\",\"name\":\"Koper\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Šmarska cesta 5B\",\"postalCode\":\"6000\",\"addressLocality\":\"Koper\",\"addressCountry\":\"SI\"}}},{\"@context\":\"https://schema.org\",\"@type\":\"EducationEvent\",\"@id\":\"https://ilke.si/#vzi-browser-cpp-ilirska-bistrica-20270111\",\"name\":\"Osnovni del tečaja CPP — kategorije B, AM, A1\",\"organizer\":{\"@type\":\"EducationalOrganization\",\"name\":\"Šola vožnje ILKE\"},\"description\":\"Prijava na CPP Kategorija B, AM in A1 osnovni del. Ilirska Bistrica. 11.01.2027 ob 16 uri.\",\"startDate\":\"2027-01-11T16:00:00\",\"url\":\"https://ilke.si/prijava-na-cpp/\",\"inLanguage\":\"sl\",\"location\":{\"@type\":\"Place\",\"name\":\"Ilirska Bistrica\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Ulica IV. armije 1\",\"postalCode\":\"6250\",\"addressLocality\":\"Ilirska Bistrica\",\"addressCountry\":\"SI\"}}}]</script></head><body><main><h1>Tečaji CPP</h1></main></body></html>",
+  "content_sha256": "68e60d1dbb3dad7310160a086eecb40e02806d30d2ebcf6a356ea74909f8e3b1"
 }
