@@ -467,6 +467,15 @@ validateRegistry(registry);
 // These sources require a normal public browser review. Do not request their
 // blocked headless route or restamp an older reviewed capture as a new visit.
 const publicBrowserReviewSchools = new Set([3147]);
+// WordPress rejects the whole manifest when any observation exceeds three days.
+// Keep a day of headroom for the next daily publish and the hourly import.
+const signedObservationMaxAge = 2 * 86400000;
+function isFreshForSignedManifest(observedAt, now = Date.now()) {
+  const observed = Date.parse(observedAt);
+  return Number.isFinite(observed) && observed <= now + 300000 &&
+    now - observed <= signedObservationMaxAge;
+}
+
 function reviewedPublicCapture(source, record, now = Date.now()) {
   if (record?.version !== 1 || record.method !== 'agent_public_browser_review' || record.school_id !== source.school_id || record.source_url !== source.url) throw new Error('Public review identity mismatch');
   const observed = Date.parse(record.observed_at);
@@ -591,6 +600,9 @@ if (process.argv.includes("--self-test")) {
     amzsTermFields('Sprejemna pisarna 23.11.2026 ZAPRTA')===null,
 
     reviewedPublicCapture(reviewSource,reviewFixture,cacheNow).observedAt===reviewFixture.observed_at,
+    isFreshForSignedManifest(reviewFixture.observed_at,Date.parse(reviewFixture.observed_at)+2*86400000),
+    !isFreshForSignedManifest(reviewFixture.observed_at,Date.parse(reviewFixture.observed_at)+2*86400000+1),
+    !isFreshForSignedManifest("invalid",cacheNow),
     refuses(()=>reviewedPublicCapture(reviewSource,{...reviewFixture,school_id:1},cacheNow)),
     refuses(()=>reviewedPublicCapture(reviewSource,{...reviewFixture,source_url:'https://other.example/'},cacheNow)),
     refuses(()=>reviewedPublicCapture(reviewSource,reviewFixture,cacheNow+8*86400000)),
@@ -1715,6 +1727,9 @@ try {
     try {
       const harvested = await harvestSource(runtime.cdp, source);
       const observedAt = harvested.observedAt || new Date().toISOString();
+      if (!isFreshForSignedManifest(observedAt)) {
+        throw new Error("Observation is too old for the next WordPress import window; retain the last good course state");
+      }
       const contentSha256 = crypto.createHash("sha256").update(harvested.html).digest("hex");
       observations.push({
         school_id: source.school_id,
