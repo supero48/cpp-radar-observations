@@ -1205,13 +1205,29 @@ async function harvestSource(cdp, source) {
           item.explicitLocation={name:'Ulica Jana Husa 1a, Ljubljana',streetAddress:'Ulica Jana Husa 1a',addressLocality:'Ljubljana'};
           item.registrationUrl=location.href;
         } else if (schoolId === 3188) {
-          const card=node.closest('.slot-item');
-          const category=clean(card?.querySelector('.slot-item__title')?.innerText).split(' ')[0];
+          const category=location.pathname.match(/\\/kategorije-vozil\\/(am|a1|a2|a|b|be|c|ce|d)\\/?$/iu)?.[1]?.toUpperCase();
+          const day=clean(node.querySelector('.svc-termin__day strong')?.textContent);
+          const monthYear=clean(node.querySelector('.svc-termin__day span')?.textContent);
+          const time=clean(node.querySelector('.svc-termin__date')?.textContent);
+          const publishedAddress=clean(node.querySelector('.svc-termin__place')?.textContent);
+          const address=publishedAddress.match(/^(.*),\\s*\\d{4}\\s+(.+)$/u);
+          if(!category || !/^\\d{1,2}$/u.test(day) || !/^\\d{1,2}\\.\\s*20\\d{2}$/u.test(monthYear) || !address) continue;
           item.titleText='Tečaj CPP — kategorija '+category;
-          item.contextText=item.titleText;
-          item.text=item.titleText+' '+text;
-          item.explicitLocation={name:'Maribor',streetAddress:'',addressLocality:'Maribor'};
-          item.registrationUrl=card?.querySelector('.slot-item__footer a')?.href;
+          item.categoryText=item.titleText;
+          text=day+'. '+monthYear+' '+time+' '+publishedAddress+' '+text;
+          item.text=text;
+          item.timeText=time;
+          item.explicitLocation={name:publishedAddress,streetAddress:address[1],addressLocality:address[2]};
+          item.mode='CLASSROOM';
+          item.registrationUrl=location.href.split('#')[0]+'#appointment-booking';
+        } else if (schoolId === 3135) {
+          if(!/^CPP\\b/iu.test(text) || !numeric.test(text)) continue;
+          const locationText=clean(node.closest('#tecaj')?.innerText);
+          if(!/PREDAVANJA\\s+CPP\\s+SE\\s+IZVAJAJO\\s+NA\\s+PERŠONOVI\\s+ULICI\\s+1\\s+PTUJ/iu.test(locationText)) continue;
+          item.titleText='Tečaj CPP — '+text.replace(/^CPP\\s*/iu,'').split(/\\s+(?:v|bo)\\s*/iu)[0].trim();
+          item.explicitLocation={name:'Peršonova ulica 1, Ptuj',streetAddress:'Peršonova ulica 1',addressLocality:'Ptuj'};
+          item.mode='CLASSROOM';
+          item.registrationUrl=location.href.split('#')[0]+'#tecaj';
         } else if (schoolId === 3125) {
           const label=clean(node.textContent);
           const pieces=label.split(/\\s+-\\s+/u);

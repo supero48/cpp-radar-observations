@@ -711,13 +711,157 @@
       "school_locality": "Maribor",
       "school_location": "",
       "domain": "solavoznje-lesnik.si",
-      "homepage_url": "https://www.solavoznje-lesnik.si/",
-      "url": "https://www.solavoznje-lesnik.si/",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/am",
       "selectors": [
-        ".slot-item__date"
+        ".svc-termini__list button.svc-termin"
       ],
       "context_text": "Tečaji CPP",
-      "max_nodes": 40,
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/a1",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/a2",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/a",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/b",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/be",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/c",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/ce",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3188,
+      "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
+      "school_locality": "Maribor",
+      "school_location": "",
+      "domain": "solavoznje-lesnik.si",
+      "homepage_url": "https://www.solavoznje-lesnik.si/index.php/avtosola",
+      "url": "https://www.solavoznje-lesnik.si/index.php/kategorije-vozil/d",
+      "selectors": [
+        ".svc-termini__list button.svc-termin"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 50,
       "extractor": "date-nodes-v1",
       "priority": 2,
       "approved": true,
@@ -1204,6 +1348,24 @@
       ],
       "context_text": "Tečaji CPP AMZS Ljubljana in Trebnje ter dodatni del A",
       "max_nodes": 30,
+      "extractor": "date-nodes-v1",
+      "priority": 2,
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "school_id": 3135,
+      "school_name": "Avto šola Center Ptuj",
+      "school_locality": "Ptuj",
+      "school_location": "Peršonova ulica 1, Ptuj",
+      "domain": "avtosola-center.si",
+      "homepage_url": "https://www.avtosola-center.si/",
+      "url": "https://www.avtosola-center.si/",
+      "selectors": [
+        "#tecaj .siteorigin-widget-tinymce p > strong"
+      ],
+      "context_text": "Tečaji CPP",
+      "max_nodes": 20,
       "extractor": "date-nodes-v1",
       "priority": 2,
       "approved": true,

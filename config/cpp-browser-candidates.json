@@ -160,6 +160,11 @@
     "url": ""
   },
   {
+    "school_id": 3274,
+    "school_name": "Center Modrivoznik, dejavnost Šole vožnje, Svetovanje v Prometu in marketing d.o.o...",
+    "url": ""
+  },
+  {
     "school_id": 3102,
     "school_name": "Društvo Topla Dlan, 4-Ka",
     "url": "https://www.4kasolavoznje.com/tecaj-cpp.html"
@@ -263,11 +268,6 @@
     "school_id": 3188,
     "school_name": "Lešnik Group, šola vožnje, Avtobusni prevozi, izobraževanje in storitve d.o.o...",
     "url": "https://www.solavoznje-lesnik.si/"
-  },
-  {
-    "school_id": 3092,
-    "school_name": "Lmm Tilia, Avtošola, Turizem in trgovina",
-    "url": "https://avtosolatilia.si/prijava-cpp/"
   },
   {
     "school_id": 3080,
