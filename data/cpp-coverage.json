@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T02:48:12.632Z",
-  "audit_generated_at": "2027-01-01T02:48:12.045Z",
+  "generated_at": "2027-01-02T09:34:04.828Z",
+  "audit_generated_at": "2027-01-02T09:34:02.455Z",
   "methodology": "Discovery worklist for every directory school. Date evidence outside an observed course interval is a review lead, never publication approval or proof of a missing course. Dates inside an observed interval may still belong to other courses; inspect all linked pages and identities. Manifest dates are not a verified WordPress public event count. Failed or stale reads do not mean the school has no courses.",
   "summary": {
     "schools": 130,
     "schools_with_website": 107,
     "approved_sources": 75,
-    "schools_with_fresh_observation": 52,
+    "schools_with_fresh_observation": 50,
     "schools_needing_website_discovery": 23,
     "schools_with_unmatched_date_evidence": 18,
     "schools_with_unread_pages": 29,
-    "schools_with_missing_or_stale_source": 7
+    "schools_with_missing_or_stale_source": 8
   },
   "schools": [
     {
@@ -19,7 +19,7 @@
       "official_url": "https://3-d.si/prijava-na-tecaj-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:26:05.543Z",
+      "latest_observed_at": "2027-01-02T09:11:44.117Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-18",
@@ -75,7 +75,7 @@
       "official_url": "https://alfago.si/urniki-tecajev/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:06.772Z",
+      "latest_observed_at": "2027-01-02T09:10:41.447Z",
       "future_dates_in_manifest": [
         "2027-01-11"
       ],
@@ -92,7 +92,7 @@
       "official_url": "https://www.avtosola-alma.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:29:27.180Z",
+      "latest_observed_at": "2027-01-02T09:15:05.478Z",
       "future_dates_in_manifest": [
         "2027-01-14",
         "2027-01-18",
@@ -102,7 +102,7 @@
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
       "pages_read": 8,
-      "pending_pages": 5,
+      "pending_pages": 66,
       "actions": [
         "CONTINUE_UNREAD_PAGES"
       ]
@@ -120,13 +120,10 @@
         "2027-01-20",
         "2027-01-28",
         "2027-02-02",
-        "2027-02-15",
         "2027-02-18",
         "2027-02-23",
-        "2027-03-15",
         "2027-03-18",
         "2027-03-23",
-        "2027-04-12",
         "2027-04-15",
         "2027-04-20"
       ],
@@ -135,7 +132,7 @@
       ],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 3,
+      "pending_pages": 5,
       "actions": [
         "REVIEW_UNIMPORTED_DATE_EVIDENCE",
         "RECHECK_MISSING_OR_STALE_SOURCE",
@@ -149,7 +146,7 @@
       "official_url": "https://www.amzs.si/solavoznje/o-soli/maribor",
       "approved_sources": 2,
       "fresh_observations": 2,
-      "latest_observed_at": "2027-01-01T02:35:12.300Z",
+      "latest_observed_at": "2027-01-02T09:20:29.057Z",
       "future_dates_in_manifest": [
         "2027-01-05",
         "2027-01-11",
@@ -171,7 +168,7 @@
       "official_url": "https://www.solavoznjeandrej.si/tecaji",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:43.578Z",
+      "latest_observed_at": "2027-01-02T09:11:19.710Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-11",
@@ -181,7 +178,7 @@
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 55,
+      "pending_pages": 53,
       "actions": [
         "CONTINUE_UNREAD_PAGES"
       ]
@@ -211,14 +208,23 @@
       "fresh_observations": 0,
       "latest_observed_at": null,
       "future_dates_in_manifest": [],
-      "unmatched_date_evidence": [],
+      "unmatched_date_evidence": [
+        "2027-01-05",
+        "2027-01-14",
+        "2027-01-19",
+        "2027-02-02",
+        "2027-02-11",
+        "2027-02-16",
+        "2027-03-02",
+        "2027-03-16"
+      ],
       "missing_observation_sources": [],
-      "audit_status": "VERIFICATION_OR_LOGIN_REQUIRED",
-      "pages_read": 0,
+      "audit_status": "UPCOMING_EVIDENCE",
+      "pages_read": 2,
       "pending_pages": 0,
       "actions": [
-        "FIND_PUBLISHABLE_SOURCE",
-        "REVIEW_ACCESS_LIMIT"
+        "REVIEW_UNIMPORTED_DATE_EVIDENCE",
+        "FIND_PUBLISHABLE_SOURCE"
       ]
     },
     {
@@ -278,7 +284,7 @@
       "official_url": "https://amdpostojna.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:26:12.358Z",
+      "latest_observed_at": "2027-01-02T09:11:51.024Z",
       "future_dates_in_manifest": [
         "2027-01-05",
         "2027-01-11",
@@ -300,7 +306,7 @@
       "official_url": "https://avtosola-center.si/teoreticni-del/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:35:18.851Z",
+      "latest_observed_at": "2027-01-02T09:20:36.387Z",
       "future_dates_in_manifest": [
         "2027-01-06"
       ],
@@ -317,7 +323,7 @@
       "official_url": "https://avtosola-loncar.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:27:23.523Z",
+      "latest_observed_at": "2027-01-02T09:13:03.027Z",
       "future_dates_in_manifest": [
         "2027-01-11",
         "2027-02-22"
@@ -335,7 +341,7 @@
       "official_url": "https://maxima.si/tecaj-cestno-prometnih-predpisov/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:27:31.105Z",
+      "latest_observed_at": "2027-01-02T09:13:12.326Z",
       "future_dates_in_manifest": [
         "2027-01-15"
       ],
@@ -354,17 +360,14 @@
       "fresh_observations": 0,
       "latest_observed_at": null,
       "future_dates_in_manifest": [],
-      "unmatched_date_evidence": [
-        "2027-01-01"
-      ],
+      "unmatched_date_evidence": [],
       "missing_observation_sources": [
         "https://avtosola-triglav.si/"
       ],
-      "audit_status": "UPCOMING_EVIDENCE",
+      "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
       "pages_read": 1,
       "pending_pages": 0,
       "actions": [
-        "REVIEW_UNIMPORTED_DATE_EVIDENCE",
         "RECHECK_MISSING_OR_STALE_SOURCE",
         "CHECK_FOR_NEW_FUTURE_COURSES"
       ]
@@ -398,7 +401,7 @@
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
       "pages_read": 8,
-      "pending_pages": 4,
+      "pending_pages": 3,
       "actions": [
         "FIND_PUBLISHABLE_SOURCE",
         "CONTINUE_UNREAD_PAGES"
@@ -410,7 +413,7 @@
       "official_url": "https://www.solavoznjemurskasobota.si/App/Vsebina/urnik-predavanj-o-cestno-prometnih-predpisih/Podrobno",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:50.096Z",
+      "latest_observed_at": "2027-01-02T09:11:26.259Z",
       "future_dates_in_manifest": [
         "2027-01-13",
         "2027-01-18"
@@ -419,7 +422,7 @@
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 3,
+      "pending_pages": 5,
       "actions": [
         "CONTINUE_UNREAD_PAGES"
       ]
@@ -430,7 +433,7 @@
       "official_url": "https://neja74.wixsite.com/website/cpp-te%C4%8Daji",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:32:22.542Z",
+      "latest_observed_at": "2027-01-02T09:18:06.072Z",
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [
         "2027-01-06",
@@ -509,7 +512,7 @@
       "official_url": "https://avtosola-nino.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:00.108Z",
+      "latest_observed_at": "2027-01-02T09:10:33.063Z",
       "future_dates_in_manifest": [
         "2027-01-20",
         "2027-01-28"
@@ -531,7 +534,7 @@
       "official_url": "https://www.avtosolazulic.com/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:26:32.657Z",
+      "latest_observed_at": "2027-01-02T09:12:12.935Z",
       "future_dates_in_manifest": [
         "2027-01-12"
       ],
@@ -555,13 +558,24 @@
       "fresh_observations": 0,
       "latest_observed_at": null,
       "future_dates_in_manifest": [],
-      "unmatched_date_evidence": [],
+      "unmatched_date_evidence": [
+        "2027-01-02",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-11",
+        "2027-01-25"
+      ],
       "missing_observation_sources": [],
-      "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
-      "pages_read": 7,
-      "pending_pages": 0,
+      "audit_status": "UPCOMING_EVIDENCE",
+      "pages_read": 8,
+      "pending_pages": 1,
       "actions": [
-        "FIND_PUBLISHABLE_SOURCE"
+        "REVIEW_UNIMPORTED_DATE_EVIDENCE",
+        "FIND_PUBLISHABLE_SOURCE",
+        "CONTINUE_UNREAD_PAGES"
       ]
     },
     {
@@ -570,7 +584,7 @@
       "official_url": "https://cpp-online.si/tecaj-cpp-termini/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:20.324Z",
+      "latest_observed_at": "2027-01-02T09:10:55.733Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-11",
@@ -589,7 +603,7 @@
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 86,
+      "pending_pages": 79,
       "actions": [
         "REVIEW_UNIMPORTED_DATE_EVIDENCE",
         "CONTINUE_UNREAD_PAGES"
@@ -601,9 +615,8 @@
       "official_url": "https://trgovina.avtosola-smarca.com/prijava-na-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:31:35.319Z",
+      "latest_observed_at": "2027-01-02T09:17:14.210Z",
       "future_dates_in_manifest": [
-        "2027-01-04",
         "2027-01-11",
         "2027-01-13",
         "2027-01-18",
@@ -620,7 +633,7 @@
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
       "pages_read": 8,
-      "pending_pages": 6,
+      "pending_pages": 8,
       "actions": [
         "CONTINUE_UNREAD_PAGES"
       ]
@@ -733,7 +746,7 @@
       "official_url": "https://www.formula.si/sola-voznje/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:24:53.479Z",
+      "latest_observed_at": "2027-01-02T09:10:26.552Z",
       "future_dates_in_manifest": [
         "2027-01-05",
         "2027-01-19",
@@ -756,7 +769,7 @@
       "official_url": "https://www.avtosola-fortuna.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:29:52.542Z",
+      "latest_observed_at": "2027-01-02T09:15:29.884Z",
       "future_dates_in_manifest": [
         "2027-01-08",
         "2027-01-12",
@@ -778,7 +791,7 @@
       "official_url": "https://gjd.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:31:41.651Z",
+      "latest_observed_at": "2027-01-02T09:17:21.485Z",
       "future_dates_in_manifest": [
         "2027-01-12",
         "2027-01-20"
@@ -787,7 +800,7 @@
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 84,
+      "pending_pages": 83,
       "actions": [
         "CONTINUE_UNREAD_PAGES"
       ]
@@ -803,8 +816,8 @@
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
-      "pages_read": 3,
-      "pending_pages": 29,
+      "pages_read": 8,
+      "pending_pages": 22,
       "actions": [
         "FIND_PUBLISHABLE_SOURCE",
         "CONTINUE_UNREAD_PAGES"
@@ -820,12 +833,11 @@
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
-      "audit_status": "VERIFICATION_OR_LOGIN_REQUIRED",
-      "pages_read": 0,
+      "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
+      "pages_read": 5,
       "pending_pages": 0,
       "actions": [
-        "FIND_PUBLISHABLE_SOURCE",
-        "REVIEW_ACCESS_LIMIT"
+        "FIND_PUBLISHABLE_SOURCE"
       ]
     },
     {
@@ -834,7 +846,7 @@
       "official_url": "https://avtosola-ideal.si/tecaji-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:30.107Z",
+      "latest_observed_at": "2027-01-02T09:11:05.767Z",
       "future_dates_in_manifest": [
         "2027-01-15"
       ],
@@ -871,7 +883,7 @@
       "official_url": "https://www.amdmoste.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:29:59.102Z",
+      "latest_observed_at": "2027-01-02T09:15:38.036Z",
       "future_dates_in_manifest": [
         "2027-01-11",
         "2027-01-25",
@@ -926,7 +938,7 @@
       "official_url": "https://www.kampl.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:34:31.124Z",
+      "latest_observed_at": "2027-01-02T09:20:01.624Z",
       "future_dates_in_manifest": [
         "2027-01-18"
       ],
@@ -960,7 +972,7 @@
       "official_url": "https://solavoznjekos.si/prijava-cpp.html",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:27:37.922Z",
+      "latest_observed_at": "2027-01-02T09:13:19.387Z",
       "future_dates_in_manifest": [
         "2027-01-11"
       ],
@@ -988,7 +1000,7 @@
       ],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 1,
+      "pending_pages": 2,
       "actions": [
         "REVIEW_UNIMPORTED_DATE_EVIDENCE",
         "RECHECK_MISSING_OR_STALE_SOURCE",
@@ -1019,7 +1031,7 @@
       "official_url": "https://solavoznjelaura.com/tecaji",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:33:10.708Z",
+      "latest_observed_at": "2027-01-02T09:18:38.490Z",
       "future_dates_in_manifest": [
         "2027-01-18"
       ],
@@ -1036,7 +1048,7 @@
       "official_url": "https://leze.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:25:56.562Z",
+      "latest_observed_at": "2027-01-02T09:11:34.124Z",
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
@@ -1053,7 +1065,7 @@
       "official_url": "https://www.solavoznje-lesnik.si/",
       "approved_sources": 9,
       "fresh_observations": 9,
-      "latest_observed_at": "2027-01-01T02:30:58.003Z",
+      "latest_observed_at": "2027-01-02T09:16:35.788Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-19",
@@ -1194,7 +1206,7 @@
       "official_url": "https://motovv.com/prijava/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:34:37.601Z",
+      "latest_observed_at": "2027-01-02T09:20:08.479Z",
       "future_dates_in_manifest": [
         "2027-01-08"
       ],
@@ -1211,7 +1223,7 @@
       "official_url": "https://www.nada-tours.com/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:26:39.034Z",
+      "latest_observed_at": "2027-01-02T09:12:19.707Z",
       "future_dates_in_manifest": [
         "2027-01-11"
       ],
@@ -1262,7 +1274,7 @@
       "official_url": "https://www.solavoznje-relax.si/sl/tecaj-cestno-prometnih-predpisov-cpp",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:33:52.096Z",
+      "latest_observed_at": "2027-01-02T09:19:21.474Z",
       "future_dates_in_manifest": [
         "2027-01-06",
         "2027-01-18",
@@ -1282,9 +1294,9 @@
         "2027-01-11",
         "2027-01-12",
         "2027-01-13",
+        "2027-01-14",
         "2027-01-19",
-        "2027-01-26",
-        "2027-02-15"
+        "2027-01-26"
       ],
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
@@ -1301,7 +1313,7 @@
       "official_url": "https://solapob.si/prijavi-se/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:31:04.471Z",
+      "latest_observed_at": "2027-01-02T09:16:44.163Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-11",
@@ -1362,7 +1374,7 @@
       "official_url": "https://www.solavoznje-verdev.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:33:23.501Z",
+      "latest_observed_at": "2027-01-02T09:18:51.322Z",
       "future_dates_in_manifest": [
         "2027-01-11",
         "2027-02-01"
@@ -1384,12 +1396,11 @@
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
-      "audit_status": "VERIFICATION_OR_LOGIN_REQUIRED",
-      "pages_read": 0,
+      "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
+      "pages_read": 2,
       "pending_pages": 0,
       "actions": [
-        "FIND_PUBLISHABLE_SOURCE",
-        "REVIEW_ACCESS_LIMIT"
+        "FIND_PUBLISHABLE_SOURCE"
       ]
     },
     {
@@ -1419,12 +1430,11 @@
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
-      "audit_status": "VERIFICATION_OR_LOGIN_REQUIRED",
-      "pages_read": 0,
+      "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
+      "pages_read": 1,
       "pending_pages": 0,
       "actions": [
-        "FIND_PUBLISHABLE_SOURCE",
-        "REVIEW_ACCESS_LIMIT"
+        "FIND_PUBLISHABLE_SOURCE"
       ]
     },
     {
@@ -1503,35 +1513,23 @@
       "school_name": "Prometna šola Maribor (e)",
       "official_url": "https://prometna.net/sola-voznje/aktualni-dogodki/tecaj-cpp-in-ecpp-januar-2027/",
       "approved_sources": 4,
-      "fresh_observations": 3,
-      "latest_observed_at": "2027-01-01T02:35:05.536Z",
-      "future_dates_in_manifest": [
-        "2027-02-16",
-        "2027-03-16",
-        "2027-04-13"
-      ],
-      "unmatched_date_evidence": [
-        "2027-01-10",
-        "2027-01-12",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-18",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-02-14",
-        "2027-03-14",
-        "2027-04-11"
-      ],
+      "fresh_observations": 0,
+      "latest_observed_at": null,
+      "future_dates_in_manifest": [],
+      "unmatched_date_evidence": [],
       "missing_observation_sources": [
-        "https://prometna.net/sola-voznje/aktualni-dogodki/tecaj-cpp-in-ecpp-januar-2027/"
+        "https://prometna.net/sola-voznje/aktualni-dogodki/tecaj-cpp-in-ecpp-januar-2027/",
+        "https://prometna.net/sola-voznje/aktualni-dogodki/tecaj-cpp-in-ecpp-februar-2027/",
+        "https://prometna.net/sola-voznje/aktualni-dogodki/tecaj-cpp-in-ecpp-marec-2027/",
+        "https://prometna.net/sola-voznje/aktualni-dogodki/tecaj-cpp-in-ecpp-april-2027/"
       ],
-      "audit_status": "UPCOMING_EVIDENCE",
-      "pages_read": 7,
-      "pending_pages": 4,
+      "audit_status": "ROBOTS_RESTRICTED",
+      "pages_read": 0,
+      "pending_pages": 0,
       "actions": [
-        "REVIEW_UNIMPORTED_DATE_EVIDENCE",
         "RECHECK_MISSING_OR_STALE_SOURCE",
-        "CONTINUE_UNREAD_PAGES"
+        "REVIEW_ACCESS_LIMIT",
+        "CHECK_FOR_NEW_FUTURE_COURSES"
       ]
     },
     {
@@ -1556,29 +1554,36 @@
       "school_name": "Prometni Center Blisk izobraževanje (e)",
       "official_url": "https://www.blisk-as.si/cpp-pp-termini",
       "approved_sources": 1,
-      "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:33:04.166Z",
-      "future_dates_in_manifest": [
+      "fresh_observations": 0,
+      "latest_observed_at": null,
+      "future_dates_in_manifest": [],
+      "unmatched_date_evidence": [
+        "2027-01-11",
         "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
         "2027-01-25",
         "2027-01-26",
         "2027-01-28",
+        "2027-02-09",
         "2027-02-22",
+        "2027-03-08",
         "2027-03-22",
+        "2027-03-23",
         "2027-04-19"
       ],
-      "unmatched_date_evidence": [
-        "2027-01-11",
-        "2027-02-09",
-        "2027-03-08"
+      "missing_observation_sources": [
+        "https://www.blisk-as.si/cpp-pp-termini"
       ],
-      "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
       "pending_pages": 27,
       "actions": [
         "REVIEW_UNIMPORTED_DATE_EVIDENCE",
-        "CONTINUE_UNREAD_PAGES"
+        "RECHECK_MISSING_OR_STALE_SOURCE",
+        "CONTINUE_UNREAD_PAGES",
+        "CHECK_FOR_NEW_FUTURE_COURSES"
       ]
     },
     {
@@ -1604,7 +1609,7 @@
       "official_url": "https://solavoznje-relax.si/sl/termini-tecajev",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:24:46.551Z",
+      "latest_observed_at": "2027-01-02T09:10:19.268Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-05",
@@ -1689,9 +1694,11 @@
       "official_url": "https://alfa-b.si/urniki-tecajev/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:28:14.317Z",
+      "latest_observed_at": "2027-01-02T09:13:47.239Z",
       "future_dates_in_manifest": [
-        "2027-01-13"
+        "2027-01-13",
+        "2027-01-21",
+        "2027-01-23"
       ],
       "unmatched_date_evidence": [
         "2027-01-04",
@@ -1704,7 +1711,7 @@
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 1,
+      "pending_pages": 3,
       "actions": [
         "REVIEW_UNIMPORTED_DATE_EVIDENCE",
         "CONTINUE_UNREAD_PAGES"
@@ -1733,7 +1740,7 @@
       "official_url": "https://vezi.si/prijava-na-tecaj-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:28:20.770Z",
+      "latest_observed_at": "2027-01-02T09:13:55.710Z",
       "future_dates_in_manifest": [
         "2027-01-19"
       ],
@@ -1767,7 +1774,7 @@
       "official_url": "https://solavoznjecadej.si/tecaji-prijava/prijavnica-tecaj-iz-cestnoprometnih-predpisov-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:28:26.855Z",
+      "latest_observed_at": "2027-01-02T09:14:01.916Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-14",
@@ -1811,7 +1818,7 @@
       "official_url": "https://www.solavoznjefelix.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:27:02.251Z",
+      "latest_observed_at": "2027-01-02T09:12:43.737Z",
       "future_dates_in_manifest": [
         "2027-01-06"
       ],
@@ -1828,7 +1835,7 @@
       "official_url": "https://www.ferdo.si/prijava-na-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:33:43.793Z",
+      "latest_observed_at": "2027-01-02T09:19:13.110Z",
       "future_dates_in_manifest": [
         "2027-01-05",
         "2027-01-11"
@@ -1871,7 +1878,7 @@
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
       "pages_read": 8,
-      "pending_pages": 94,
+      "pending_pages": 1,
       "actions": [
         "FIND_PUBLISHABLE_SOURCE",
         "CONTINUE_UNREAD_PAGES"
@@ -1992,7 +1999,7 @@
       "official_url": "https://www.nomago.si/sola-voznje/tecaj-cpp",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:28:46.907Z",
+      "latest_observed_at": "2027-01-02T09:14:22.692Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-11",
@@ -2011,7 +2018,7 @@
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
       "pages_read": 8,
-      "pending_pages": 87,
+      "pending_pages": 100,
       "actions": [
         "CONTINUE_UNREAD_PAGES"
       ]
@@ -2039,7 +2046,7 @@
       "official_url": "https://aspolo.si/tecaj-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:28:53.322Z",
+      "latest_observed_at": "2027-01-02T09:14:29.649Z",
       "future_dates_in_manifest": [
         "2027-01-11",
         "2027-01-13",
@@ -2060,7 +2067,7 @@
       "official_url": "https://www.avto-prah.si/sola-voznje/tecaji-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:27:11.372Z",
+      "latest_observed_at": "2027-01-02T09:12:50.356Z",
       "future_dates_in_manifest": [
         "2027-01-06"
       ],
@@ -2077,7 +2084,7 @@
       "official_url": "https://www.solavoznje.sapac.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:29:00.056Z",
+      "latest_observed_at": "2027-01-02T09:14:36.126Z",
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
@@ -2111,7 +2118,7 @@
       "official_url": "https://www.slavi.si/si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:31:48.210Z",
+      "latest_observed_at": "2027-01-02T09:17:29.249Z",
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
@@ -2196,7 +2203,7 @@
       "official_url": "https://www.avtosola-vito.si/tecaj-cpp-2/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:29:06.910Z",
+      "latest_observed_at": "2027-01-02T09:14:43.984Z",
       "future_dates_in_manifest": [
         "2027-01-04",
         "2027-01-06"
@@ -2231,7 +2238,7 @@
       "official_url": "https://voznik1a.si/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:31:21.586Z",
+      "latest_observed_at": "2027-01-02T09:17:00.349Z",
       "future_dates_in_manifest": [
         "2027-01-19",
         "2027-01-21"
@@ -2271,12 +2278,11 @@
       "future_dates_in_manifest": [],
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
-      "audit_status": "VERIFICATION_OR_LOGIN_REQUIRED",
-      "pages_read": 0,
+      "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
+      "pages_read": 2,
       "pending_pages": 0,
       "actions": [
-        "FIND_PUBLISHABLE_SOURCE",
-        "REVIEW_ACCESS_LIMIT"
+        "FIND_PUBLISHABLE_SOURCE"
       ]
     },
     {
@@ -2308,7 +2314,7 @@
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
       "pages_read": 8,
-      "pending_pages": 37,
+      "pending_pages": 35,
       "actions": [
         "FIND_PUBLISHABLE_SOURCE",
         "CONTINUE_UNREAD_PAGES"
@@ -2325,8 +2331,8 @@
       "unmatched_date_evidence": [],
       "missing_observation_sources": [],
       "audit_status": "NO_CONFIRMED_FUTURE_CPP_IN_READ_PAGES",
-      "pages_read": 8,
-      "pending_pages": 95,
+      "pages_read": 6,
+      "pending_pages": 99,
       "actions": [
         "FIND_PUBLISHABLE_SOURCE",
         "CONTINUE_UNREAD_PAGES"
@@ -2338,7 +2344,7 @@
       "official_url": "https://www.solavoznje-steflic.net/tecaj-cpp",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:27:16.965Z",
+      "latest_observed_at": "2027-01-02T09:12:56.183Z",
       "future_dates_in_manifest": [
         "2027-02-01",
         "2027-04-05"
@@ -2356,7 +2362,7 @@
       "official_url": "https://stop.si/prijava-na-cpp/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:29:13.457Z",
+      "latest_observed_at": "2027-01-02T09:14:52.365Z",
       "future_dates_in_manifest": [
         "2027-01-27",
         "2027-02-22"
@@ -2378,7 +2384,7 @@
       "official_url": "https://www.asjezica.si/",
       "approved_sources": 2,
       "fresh_observations": 2,
-      "latest_observed_at": "2027-01-01T02:32:02.271Z",
+      "latest_observed_at": "2027-01-02T09:17:44.682Z",
       "future_dates_in_manifest": [
         "2027-01-06",
         "2027-01-11",
@@ -2422,7 +2428,7 @@
       "official_url": "https://videcnik.si/sl/",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:34:45.039Z",
+      "latest_observed_at": "2027-01-02T09:20:15.136Z",
       "future_dates_in_manifest": [
         "2027-01-11",
         "2027-01-15",
@@ -2496,7 +2502,7 @@
       "official_url": "https://modrivoznik.si/avtosola/maribor",
       "approved_sources": 5,
       "fresh_observations": 5,
-      "latest_observed_at": "2027-01-01T02:34:24.443Z",
+      "latest_observed_at": "2027-01-02T09:19:54.734Z",
       "future_dates_in_manifest": [
         "2027-01-05",
         "2027-01-11",
@@ -2511,7 +2517,7 @@
         "2027-03-30"
       ],
       "unmatched_date_evidence": [
-        "2027-01-01"
+        "2027-01-02"
       ],
       "missing_observation_sources": [],
       "audit_status": "UPCOMING_EVIDENCE",
@@ -2544,7 +2550,7 @@
       "official_url": "https://zsam-celje.si/sola-voznje/tecaj-cpp",
       "approved_sources": 1,
       "fresh_observations": 1,
-      "latest_observed_at": "2027-01-01T02:31:15.566Z",
+      "latest_observed_at": "2027-01-02T09:16:54.270Z",
       "future_dates_in_manifest": [
         "2027-01-18"
       ],
